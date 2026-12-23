@@ -4,7 +4,7 @@ Learn to value a company, from accounting to M&A, using the real accounts of Juv
 
 ## Download
 
-### [⬇ Download the course (ZIP, about 2 MB)](https://github.com/Nat-404/juventus-valuation-course/releases/latest/download/Juventus-Valuation-Course.zip)
+### [⬇ Download the course (ZIP, 1.4 MB)](https://github.com/Nat-404/juventus-valuation-course/releases/latest/download/Juventus-Valuation-Course.zip)
 
 All the workbooks, the solutions, the syllabus and the concept handbook.
 
